@@ -73,8 +73,8 @@ La página web incluye:
 ---
 
 ## 👨‍💻 Autor
-
-Estudiante de la carrera de Informática
+Felipe Andres Astete Vásquez,
+Estudiante de la carrera de técnico en Informática
 Instituto Tecnológico – Universidad Católica de Temuco
 
 ---
